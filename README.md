@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.png" width="128" alt="DownCloud icon: a white USB stick with a download arrow on orange">
+</p>
+
 # DownCloud
 
 A macOS menu bar app that saves a SoundCloud track as an MP3.
